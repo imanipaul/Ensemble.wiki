@@ -1,43 +1,43 @@
-Project 3 Conventions
+# Project 3 Guidelines
 
-**Project Description**
+## **Project Description**
 
 Our project will create a message board for GA students. The app will allow them to make posts, and comment on ones that they are interested in. Threads will be made of initial posts and all related comments. Users will be able to sign in, and create new posts or comments. However, users who are not signed up will only be allowed to view posts. Threads will be assigned categories, thus allowing users to filter all threads by a certain category. 
 
-**Naming Branches:**
+## **Naming Branches:**
 
 -Initials dash branch purpose
 
 -ex: IP-newcomponent
 
-**Committing**
+## **Committing**
 
 -COMMIT OFTEN
 
-**Variable Names:**
+## **Variable Names:**
 
 - As specific as possible, hyphens are encouraged
 
-**Merging**
+## **Merging**
 - Always merge after approval and delete branch
 
 - Include all Routes and Switch inside App.js
 
 
-**Merge Conflicts:**
+## **Merge Conflicts:**
 - Everyone whose code is affected should be present
 
 - Imani will let everyone know when merges to master happen
 
 - Every morning start with a git pull to get new changes
 
-**Testing**
+## **Testing**
 - Always test feature before approving
 
 - Git fetch and checkout feature branch
 
 
-**Timeline**
+## **Timeline**
 
 - Thursday: project proposal completed, basic environment set up, all components established
 
