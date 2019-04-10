@@ -1,3 +1,6 @@
 Project 3 Conventions
 
-This is where we will write naming conventions etc.
+Naming Branches:
+
+-Initials dash branch purpose
+-ex: IP-newcomponent
