@@ -37,11 +37,9 @@ Project 3 Conventions
 
 -Thursday: project proposal completed, basic environment set up, all components established
 
--Friday: complete database and tables
+-Friday: complete database and tables, finish auth
 
--Saturday: Work on CSS
-
--Sunday: 
+-Weekend: Styling 
 
 -Monday: MVP
 
