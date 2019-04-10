@@ -30,3 +30,12 @@ Project 3 Conventions
 - Git fetch and checkout feature branch
 
 
+**Timeline**
+
+-Thursday: project proposal completed, basic environment set up
+
+-Friday:
+
+-Saturday
+
+
