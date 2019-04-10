@@ -6,6 +6,10 @@ Project 3 Conventions
 
 -ex: IP-newcomponent
 
+**Committing**
+
+-COMMIT OFTEN
+
 **Variable Names:**
 
 - As specific as possible, hyphens are encouraged
@@ -14,7 +18,6 @@ Project 3 Conventions
 - Always merge after approval and delete branch
 
 - Include all Routes and Switch inside App.js
-
 
 
 **Merge Conflicts:**
@@ -32,10 +35,14 @@ Project 3 Conventions
 
 **Timeline**
 
--Thursday: project proposal completed, basic environment set up
+-Thursday: project proposal completed, basic environment set up, all components established
 
--Friday:
+-Friday: complete database and tables
 
--Saturday
+-Saturday: Work on CSS
+
+-Sunday: 
+
+-Monday: MVP
 
 
