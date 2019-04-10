@@ -8,7 +8,7 @@ Project 3 Conventions
 
 **Variable Names:**
 
-- as specific as possible, hyphens are encouraged
+- As specific as possible, hyphens are encouraged
 
 **Merging**
 - Always merge after approval and delete branch
