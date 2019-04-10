@@ -1,20 +1,32 @@
 Project 3 Conventions
 
-Naming Branches:
+**Naming Branches:**
 
 -Initials dash branch purpose
 
 -ex: IP-newcomponent
 
-Variable Names:
+**Variable Names:**
 
 - as specific as possible, hyphens are encouraged
 
+**Merging**
+- Always merge after approval and delete branch
 
-Merge Conflicts:
+- Include all Routes and Switch inside App.js
+
+
+
+**Merge Conflicts:**
 - Everyone whose code is affected should be present
 
 - Imani will let everyone know when merges to master happen
 
 - Every morning start with a git pull to get new changes
+
+**Testing**
+- Always test feature before approving
+
+- Git fetch and checkout feature branch
+
 
