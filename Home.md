@@ -12,10 +12,9 @@ Variable Names:
 
 
 Merge Conflicts:
-- All people who's code is affected should be present
+- Everyone whose code is affected should be present
 
 - Imani will let everyone know when merges to master happen
 
 - Every morning start with a git pull to get new changes
 
-- 
