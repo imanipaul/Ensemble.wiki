@@ -35,12 +35,12 @@ Project 3 Conventions
 
 **Timeline**
 
--Thursday: project proposal completed, basic environment set up, all components established
+- Thursday: project proposal completed, basic environment set up, all components established
 
--Friday: complete database and tables, finish auth
+- Friday: complete database and tables, finish auth
 
--Weekend: Styling 
+- Weekend: Styling 
 
--Monday: MVP
+- Monday: MVP
 
 
