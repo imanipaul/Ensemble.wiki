@@ -1,6 +1,6 @@
 ## **Project Description**
 
-Our project will create a message board for GA students. The app will allow them to make posts, and comment on ones that they are interested in. Threads will be made of initial posts and all related comments. Users will be able to sign in, and create new posts or comments. However, users who are not signed up will only be allowed to view posts. Threads will be assigned categories, thus allowing users to filter all threads by a certain category. 
+Our project will create a message board for GA students. The app will allow them to make posts, and comment on ones that they are interested in. Threads will be made of initial posts and all related comments. Users will be able to sign in, and create new posts or comments. However, users who are not signed up will only be allowed to view posts. Threads will be assigned categories, thus allowing users to filter all threads by a certain category. Both current students and alumni are encouraged to join and interact.
 
 ## **Naming Branches:**
 
