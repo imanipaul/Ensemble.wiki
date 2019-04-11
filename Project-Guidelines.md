@@ -34,6 +34,20 @@ Our project will create a message board for GA students. The app will allow them
 
 - Git fetch and checkout feature branch
 
+##Initial Categories##
+
+- Homework
+
+- Projects
+
+- Lessons
+
+- Services
+
+- Food/Eating
+
+- Student Life
+
 
 ## **Timeline**
 
